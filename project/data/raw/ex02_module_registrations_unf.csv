@@ -1,0 +1,7 @@
+RegistrationID,RegDate,StudentID,StudentName,StudentEmail,ProgrammeID,ProgrammeName,ModuleID,ModuleTitle,LecturerID,LecturerName,Credits
+R001,2026-09-05,S01,Ahmed Raza,ahmed@email.com,P10,Data Science,M01,Databases,L01,Dr Smith,20
+R001,2026-09-05,S01,Ahmed Raza,ahmed@email.com,P10,Data Science,M02,Python Programming,L02,Dr Khan,20
+R002,2026-09-06,S02,Fatima Noor,fatima@email.com,P11,Cyber Security,M03,Networks,L03,Dr Brown,20
+R002,2026-09-06,S02,Fatima Noor,fatima@email.com,P11,Cyber Security,M04,Ethical Hacking,L04,Dr Wilson,20
+R003,2026-09-06,S03,Adam Yusuf,adam@email.com,P10,Data Science,M01,Databases,L01,Dr Smith,20
+R003,2026-09-06,S03,Adam Yusuf,adam@email.com,P10,Data Science,M05,Statistics,L05,Dr Patel,20

@@ -1,0 +1,7 @@
+OrderID,OrderDate,CustomerID,CustomerName,CustomerAddress,BookID,BookTitle,AuthorName,Quantity,UnitPrice
+101,2026-01-12,C01,Aisha Khan,14 King Street,B01,Database Systems,John Lewis,2,25.0
+101,2026-01-12,C01,Aisha Khan,14 King Street,B03,SQL Basics,Sarah Reed,1,18.0
+102,2026-01-14,C02,Bilal Ahmed,22 Park Road,B02,Web Development,Emma Stone,1,30.0
+102,2026-01-14,C02,Bilal Ahmed,22 Park Road,B03,SQL Basics,Sarah Reed,3,18.0
+103,2026-01-16,C03,Hannah Ali,9 Green Lane,B01,Database Systems,John Lewis,1,25.0
+103,2026-01-16,C03,Hannah Ali,9 Green Lane,B04,Python for Data,Mark Jones,2,28.0

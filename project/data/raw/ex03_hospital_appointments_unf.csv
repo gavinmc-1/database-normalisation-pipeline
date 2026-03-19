@@ -1,0 +1,7 @@
+ApptID,ApptDate,PatientID,PatientName,PatientAddress,DoctorID,DoctorName,DeptID,DeptName,MedicineID,MedicineName,Dosage,Quantity
+A1001,2026-02-11,P01,Sara Malik,10 Hill Road,D01,Dr Adams,DP1,Cardiology,M01,Aspirin,75mg,30
+A1001,2026-02-11,P01,Sara Malik,10 Hill Road,D01,Dr Adams,DP1,Cardiology,M02,Beta Blocker,50mg,20
+A1002,2026-02-12,P02,Hamza Ali,4 River Street,D02,Dr Patel,DP2,Neurology,M03,Paracetamol,500mg,10
+A1002,2026-02-12,P02,Hamza Ali,4 River Street,D02,Dr Patel,DP2,Neurology,M04,Ibuprofen,200mg,15
+A1003,2026-02-13,P03,Noor Khan,88 Station Road,D01,Dr Adams,DP1,Cardiology,M01,Aspirin,75mg,60
+A1003,2026-02-13,P03,Noor Khan,88 Station Road,D01,Dr Adams,DP1,Cardiology,M05,Statin,10mg,30
